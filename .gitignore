@@ -1,0 +1,23 @@
+# 보안 및 민감 정보 보호 패턴 (필수)
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.token
+*secret*
+*credential*
+credentials.toml
+secrets.toml
+.streamlit/secrets.toml
+*.xlsx
+*.csv
+
+# Node.js / Vite 빌드 산출물 및 의존성
+node_modules/
+dist/
+dist-ssr/
+*.tsbuildinfo
+*.local
+.DS_Store
+Thumbs.db
